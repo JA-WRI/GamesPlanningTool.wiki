@@ -1,15 +1,20 @@
 Welcome to the GamesPlanningTool wiki!
 
 [[01. Meeting Minutes]]<br>
-[[02. Requirements]]<br>
-[[03. Release Planning]]<br>
-[[04. Architecture]]<br>
-[[05. User Interface Design]]<br>
-[[06. Testing Plan and Report]]<br>
-[[07. Defect Tracking Report]]<br>
-[[08. Code Review Report]]<br>
-[[09. Refactoring Report]]<br>
-[[10. Quality Measurements]]<br>
-[[11. Professional ethics and accountability]]<br>
-[[12. Meeting Minutes]]<br>
+[[02. Risks]]<br>
+[[03. User consent and end-user license agreement]]<br>
+[[04. Legal and Ethical issues]]<br>
+[[05. Economic]]<br>
+[[06. Budget]]<br>
+[[07. Personas]]<br>
+[[08. Diversity statement]]<br>
+[[09. Overall Architecture and Class Diagrams]]<br>
+[[10. Infrastructure and tools]]<br>
+[[11. Name Conventions]]<br>
+[[12. Testing Plan and Continuous Integration]]<br>
+[[13. Security]]<br>
+[[14. Performance]]<br>
+[[15. Deployment Plan and Infrastructure]]<br>
+[[16. Missing knowledge and Independent Learning]]<br>
+[[17. Iteration and Release Notes]]<br>
 [[Appendix]]<br>
