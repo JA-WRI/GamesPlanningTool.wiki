@@ -17,4 +17,3 @@ Welcome to the GamesPlanningTool wiki!
 [[15. Deployment Plan and Infrastructure]]<br>
 [[16. Missing knowledge and Independent Learning]]<br>
 [[17. Iteration and Release Notes]]<br>
-[[Appendix]]<br>
